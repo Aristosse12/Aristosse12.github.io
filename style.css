@@ -57,9 +57,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offse
 .projects-note{color:#6f7d92;font-size:.8rem;margin-top:22px}
 @media(max-width:850px){.project-card{grid-template-columns:minmax(220px,40%) minmax(0,1fr);column-gap:20px;padding:18px}}
 @media(max-width:650px){.project-card{grid-template-columns:minmax(0,1fr);grid-template-areas:"images" "topline" "title" "description" "tags" "link";grid-template-rows:none;padding:16px}.project-card h3{font-size:1.12rem}}
+
 .brand-logo {
     width: 42px;
     height: 42px;
-    object-fit: contain;
+    object-fit: cover;
     border-radius: 50%;
 }
