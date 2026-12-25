@@ -259,21 +259,6 @@
     </div>
   </footer>
 
-  <script>
-    const bouton = document.querySelector('.menu-toggle');
-    const menu = document.querySelector('.nav-links');
-
-    function ouvrirMenu(ouvert) {
-      menu.classList.toggle('open', ouvert);
-      bouton.setAttribute('aria-expanded', ouvert);
-      bouton.setAttribute('aria-label', ouvert ? 'Fermer le menu' : 'Ouvrir le menu');
-    }
-
-    bouton.addEventListener('click', () => ouvrirMenu(!menu.classList.contains('open')));
-    menu.querySelectorAll('a').forEach(lien => lien.addEventListener('click', () => ouvrirMenu(false)));
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') ouvrirMenu(false); });
-
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>

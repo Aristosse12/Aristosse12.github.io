@@ -31,3 +31,6 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 
 document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
+
+// Les blocs ne sont masqués que si ce script a bien fonctionné
+document.documentElement.classList.add("js");
