@@ -134,3 +134,15 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offse
     object-fit: cover;
     border-radius: 50%;
 }
+
+.footer-brand {
+    display: inline-flex;
+    align-items: center;
+}
+
+.footer-brand img {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+    border-radius: 50%;
+}
