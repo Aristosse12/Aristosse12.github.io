@@ -65,3 +65,19 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offse
     object-fit: contain;
     border-radius: 50%;
 }
+
+.site-header .brand {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.site-header .brand-logo {
+    display: block !important;
+    width: 36px !important;
+    height: 36px !important;
+    max-width: 36px !important;
+    max-height: 36px !important;
+    object-fit: cover;
+    border-radius: 50%;
+}
